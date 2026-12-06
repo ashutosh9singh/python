@@ -7,6 +7,5 @@ def describe_number(num: int) -> str:
 
     elif(num%5==0):
         return "Buzz"
-
     else:
         return "Normal"
