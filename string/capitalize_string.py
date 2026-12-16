@@ -6,7 +6,6 @@ def capitalize_string(lst):
     
     return new_str      
     
-
 strr=input("enter a sentence: ").split()
 updated_str=capitalize_string(strr)
 print(updated_str)
