@@ -2,9 +2,6 @@
 
 A collection of Python programs, exercises, and exam practice problems written while learning core Python concepts from scratch.
 
-![Python](https://shields.io)
-![Status](https://shields.io)
-
 ## Repository Structure
 
 | Folder | Topics & Examples Covered |
